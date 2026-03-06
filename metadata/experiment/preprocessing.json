@@ -1,0 +1,22 @@
+{
+  "Software": "MNE-Python",
+  "Version": "1.6.0",
+  "Steps": {
+    "Filtering": {
+      "HighPass": 0.1,
+      "LowPass": 40,
+      "Notch": [50, 100]
+    },
+    "Resampling": 250,
+    "ICA": {
+      "Method": "FastICA",
+      "Components": 20,
+      "Reject": ["EOG", "ECG"]
+    },
+    "Epoching": {
+      "tmin": -0.2,
+      "tmax": 0.8,
+      "Baseline": [-0.2, 0.0]
+    }
+  }
+}

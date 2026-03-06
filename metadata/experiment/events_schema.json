@@ -1,0 +1,25 @@
+{ 
+  "puprose": "interpretaion of events.tsv file",
+  
+  "onset": {
+    "description": "Event onset time in seconds"
+  },
+  "duration": {
+    "description": "Event duration in seconds"
+  },
+  "trial_type": {
+    "description": "Experimental condition",
+    "levels": {
+      "standard": "Frequent non-target stimulus",
+      "target": "Rare target stimulus"
+    }
+  },
+  "response": {
+    "description": "Button pressed by subject",
+    "levels": {
+      "left": "Left button",
+      "right": "Right button",
+      "none": "No response"
+    }
+  }
+}

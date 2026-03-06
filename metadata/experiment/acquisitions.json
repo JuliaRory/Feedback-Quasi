@@ -1,0 +1,12 @@
+{
+  "Modality": "EEG",
+  "Manufacturer": "BrainProducts",
+  "DeviceModel": "NVX136",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 50,
+  "EEGReference": "midline frontal",
+  "EEGGround": "midline frontal",
+  "ElectrodePlacement": "10-20",
+  "RecordingRoom": "kinda shielded",
+  "Notes": "Impedance < 20 kOhm"
+}

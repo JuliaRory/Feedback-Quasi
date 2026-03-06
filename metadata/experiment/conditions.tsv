@@ -1,0 +1,3 @@
+condition_id	stimulus_type	probability	response_required
+FOR EXAMPLE	    circle	        0.8	        no
+target	        square	        0.2	        yes
